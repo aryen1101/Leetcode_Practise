@@ -45,6 +45,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0001-two-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0075-sort-colors) |
@@ -150,6 +151,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
