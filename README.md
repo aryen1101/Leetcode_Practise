@@ -132,6 +132,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0169-majority-element) |
 | [0560-subarray-sum-equals-k](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -191,6 +192,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0020-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0115-distinct-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -323,6 +325,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2747-count-zero-request-servers](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2747-count-zero-request-servers) |
