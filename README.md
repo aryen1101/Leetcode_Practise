@@ -101,6 +101,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0075-sort-colors](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0075-sort-colors) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -217,6 +218,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
