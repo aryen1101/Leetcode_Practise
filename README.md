@@ -50,6 +50,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0042-trapping-rain-water](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0078-subsets) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -278,6 +279,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0078-subsets) |
 | [1386-cinema-seat-allocation](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1386-cinema-seat-allocation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -434,4 +436,8 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
