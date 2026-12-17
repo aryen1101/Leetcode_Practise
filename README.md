@@ -52,6 +52,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0053-maximum-subarray](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0079-word-search) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -201,6 +202,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0079-word-search) |
 | [1260-shift-2d-grid](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1260-shift-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -212,6 +214,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0020-valid-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0115-distinct-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0940-distinct-subsequences-ii) |
@@ -376,6 +379,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1992-find-all-groups-of-farmland) |
@@ -449,4 +453,5 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0022-generate-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
