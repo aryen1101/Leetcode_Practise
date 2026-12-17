@@ -209,6 +209,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0115-distinct-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -300,6 +301,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0115-distinct-subsequences) |
@@ -389,6 +391,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -442,5 +445,6 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
