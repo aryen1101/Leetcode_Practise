@@ -14,7 +14,7 @@ class Solution {
                 count0++;
             }
 
-            while(count0 > k){
+            if(count0 > k){
 
                 if(nums[left] == 0){
                     count0--;
