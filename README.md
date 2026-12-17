@@ -108,6 +108,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0031-next-permutation](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0075-sort-colors) |
+| [0876-middle-of-the-linked-list](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0876-middle-of-the-linked-list) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3983-subsequence-after-one-replacement) |
@@ -364,6 +365,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Linked List
 |  |
 | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Breadth-First Search
 |  |
