@@ -149,6 +149,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0076-minimum-window-substring](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0169-majority-element) |
+| [0424-longest-repeating-character-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -219,6 +220,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0076-minimum-window-substring](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0115-distinct-subsequences) |
+| [0424-longest-repeating-character-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0940-distinct-subsequences-ii) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -357,6 +359,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0076-minimum-window-substring) |
+| [0424-longest-repeating-character-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0930-binary-subarrays-with-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
