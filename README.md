@@ -74,6 +74,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -110,6 +111,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [0075-sort-colors](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3983-subsequence-after-one-replacement) |
@@ -230,6 +232,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2409-count-days-spent-together) |
