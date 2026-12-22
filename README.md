@@ -234,6 +234,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [1844-replace-all-digits-with-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2409-count-days-spent-together) |
@@ -326,6 +327,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
