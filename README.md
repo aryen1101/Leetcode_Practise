@@ -6,6 +6,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0877-stone-game) |
@@ -487,4 +488,8 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0206-reverse-linked-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
