@@ -35,6 +35,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [3870-count-commas-in-range](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -256,6 +258,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3894-traffic-signal-color](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
