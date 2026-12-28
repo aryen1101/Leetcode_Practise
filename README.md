@@ -106,6 +106,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [3875-construct-uniform-parity-array-i](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3904-smallest-stable-index-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3904-smallest-stable-index-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -214,6 +215,7 @@ A collection of LeetCode solutions in Java, organized by topic and difficulty wi
 | [3312-sorted-gcd-pair-queries](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3904-smallest-stable-index-ii](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/aryen1101/Leetcode_Daily_Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
